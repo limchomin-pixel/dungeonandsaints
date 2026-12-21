@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DUNGEON & SAINTS — 던전 앤 세인트</title>
+<meta name="description" content="메달을 잇고 터뜨려 싸우는 다크 판타지 퍼즐 로그라이트. Steam, iOS, Android 2027년 출시 예정.">
+<style>
+:root{--bg:#0c0a0b;--bone:#e9dfcf;--dim:#a79d8f;--red:#e5482f;--gold:#d6a34e;--line:#3a3230}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:var(--bone);font-family:"Nanum Myeongjo","Noto Serif KR","Noto Serif CJK KR",Georgia,"Times New Roman",serif;line-height:1.8;font-size:17px;word-break:keep-all;
+background:radial-gradient(ellipse at 50% 0%,#241a17 0%,var(--bg) 60%) no-repeat}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+header{text-align:center;padding:84px 0 56px;border-bottom:1px solid var(--line)}
+.star{color:var(--red);font-size:22px;letter-spacing:.8em;margin-right:-.8em}
+h1{font-size:clamp(34px,8vw,62px);letter-spacing:.08em;margin:18px 0 6px;font-weight:800;line-height:1.15}
+h1 span{color:var(--red)}
+.ko-title{color:var(--gold);letter-spacing:.5em;margin-right:-.5em;font-size:15px}
+.lead{max-width:560px;margin:30px auto 0;font-size:19px}
+.meta{margin-top:30px;color:var(--dim);font-size:15px}
+.meta b{color:var(--gold);font-weight:400}
+.lang{position:absolute;top:18px;right:20px;font-size:14px}
+.lang button{background:none;border:1px solid var(--line);color:var(--dim);font:inherit;padding:4px 12px;cursor:pointer}
+.lang button[aria-pressed=true]{color:var(--bone);border-color:var(--gold)}
+section{padding:48px 0;border-bottom:1px solid var(--line)}
+h2{font-size:15px;color:var(--gold);letter-spacing:.35em;font-weight:400;margin:0 0 22px}
+ul{list-style:none;margin:0;padding:0}
+li{padding:14px 0 14px 30px;position:relative;border-top:1px solid #1d1817}
+li:first-child{border-top:0}
+li:before{content:"✦";position:absolute;left:2px;color:var(--red)}
+li strong{display:block;font-weight:800}
+li span{color:var(--dim)}
+table{width:100%;border-collapse:collapse}
+td{padding:10px 0;border-top:1px solid #1d1817;vertical-align:top}
+tr:first-child td{border-top:0}
+td:first-child{color:var(--dim);width:34%}
+a{color:var(--gold)}
+footer{padding:40px 0 70px;color:var(--dim);font-size:14px;text-align:center}
+footer p{margin:4px 0}
+[lang=en]{display:none}
+body.en [lang=en]{display:revert}
+body.en [lang=ko]{display:none}
+</style>
+</head>
+<body>
+<div class="lang"><button id="bko" aria-pressed="true">한국어</button> <button id="ben" aria-pressed="false">English</button></div>
+<div class="wrap">
+<header>
+  <div class="star">✦ ✦ ✦</div>
+  <h1>DUNGEON <span>&amp;</span> SAINTS</h1>
+  <div class="ko-title" lang="ko">던전 앤 세인트</div>
+  <p class="lead" lang="ko">종이 울리는 던전으로 내려가 퍼즐로 싸우는 다크 판타지 로그라이트. 메달을 잇고 터뜨려 적을 베고, 장비와 유물로 매번 다른 성인을 만든다.</p>
+  <p class="lead" lang="en">A dark fantasy puzzle roguelite. Descend beneath the tolling bell, chain medals to strike, and forge a different saint on every run.</p>
+  <p class="meta" lang="ko"><b>2027년 출시 예정</b> · Steam · iOS · Android</p>
+  <p class="meta" lang="en"><b>Coming 2027</b> · Steam · iOS · Android</p>
+</header>
+
+<section>
+  <h2 lang="ko">게임 소개</h2><h2 lang="en">ABOUT</h2>
+  <ul lang="ko">
+    <li><strong>잇고, 터뜨리고, 벤다</strong><span>판 위의 메달을 길게 이을수록 일격이 강해진다. 적이 다음에 무엇을 할지 보고 한 수를 고른다.</span></li>
+    <li><strong>네 명의 성인, 네 가지 싸움</strong><span>기사·전사·도적·마법사는 저마다 고유한 메달과 규칙으로 싸운다.</span></li>
+    <li><strong>매번 다른 한 판</strong><span>수백 가지 장비와 유물, 갈림길 지도, 막마다 바뀌는 판의 법칙. 쓰러지면 처음부터 다시 내려간다.</span></li>
+    <li><strong>되살아나는 피난처</strong><span>판 바깥에서는 무너진 거점의 방을 하나씩 되살려 새 물건과 이야기를 연다.</span></li>
+    <li><strong>그치지 않는 종</strong><span>지도 없이 끝없이 몰려오는 적을 상대하는 점수 도전 모드.</span></li>
+  </ul>
+  <ul lang="en">
+    <li><strong>Chain, break, strike</strong><span>The longer the chain of medals, the harder the blow. Read each enemy's next move before you choose yours.</span></li>
+    <li><strong>Four saints, four ways to fight</strong><span>Knight, Warrior, Rogue and Mage each fight with their own medals and rules.</span></li>
+    <li><strong>A different run every time</strong><span>Hundreds of items and relics, branching maps, and board laws that change with each act. Fall, and you start again from the top.</span></li>
+    <li><strong>A haven restored</strong><span>Between runs, rebuild the ruined refuge room by room to unlock new gear and stories.</span></li>
+    <li><strong>The Endless Toll</strong><span>A score-attack mode with no map and no end to the enemies.</span></li>
+  </ul>
+</section>
+
+<section>
+  <h2 lang="ko">정보</h2><h2 lang="en">DETAILS</h2>
+  <table lang="ko">
+    <tr><td>장르</td><td>퍼즐 로그라이트 RPG (1인용)</td></tr>
+    <tr><td>플랫폼</td><td>PC (Steam), iOS, Android</td></tr>
+    <tr><td>언어</td><td>한국어, 영어, 일본어, 중국어 간체</td></tr>
+    <tr><td>판매 방식</td><td>유료 게임 (광고·앱 안 결제 없음)</td></tr>
+    <tr><td>개발·배급</td><td>BB7 (버저비터7)</td></tr>
+    <tr><td>문의</td><td><a href="mailto:dungeonandsaints@gmail.com">dungeonandsaints@gmail.com</a></td></tr>
+  </table>
+  <table lang="en">
+    <tr><td>Genre</td><td>Puzzle roguelite RPG (single player)</td></tr>
+    <tr><td>Platforms</td><td>PC (Steam), iOS, Android</td></tr>
+    <tr><td>Languages</td><td>Korean, English, Japanese, Simplified Chinese</td></tr>
+    <tr><td>Price model</td><td>Premium (no ads, no in-app purchases)</td></tr>
+    <tr><td>Developer / Publisher</td><td>BB7 (Buzzer Beater 7)</td></tr>
+    <tr><td>Contact</td><td><a href="mailto:dungeonandsaints@gmail.com">dungeonandsaints@gmail.com</a></td></tr>
+  </table>
+</section>
+
+<footer>
+  <p lang="ko"><a href="privacy.html">개인정보처리방침</a></p>
+  <p lang="en"><a href="privacy.html">Privacy Policy</a></p>
+  <p lang="ko">버저비터7 · 대표 임초민</p>
+  <p lang="en">BB7 (Buzzer Beater 7) · Representative: LIM CHOMIN</p>
+  <p>© 2026 BB7. All rights reserved.</p>
+</footer>
+</div>
+<script>
+var en=false;try{en=(localStorage.getItem('lang')||navigator.language||'ko').slice(0,2)!=='ko'}catch(e){en=(navigator.language||'ko').slice(0,2)!=='ko'}
+function set(v){en=v;document.body.classList.toggle('en',v);document.documentElement.lang=v?'en':'ko';
+document.getElementById('bko').setAttribute('aria-pressed',!v);document.getElementById('ben').setAttribute('aria-pressed',v);try{localStorage.setItem('lang',v?'en':'ko')}catch(e){}}
+document.getElementById('bko').onclick=function(){set(false)};document.getElementById('ben').onclick=function(){set(true)};set(en);
+</script>
+</body>
+</html>
